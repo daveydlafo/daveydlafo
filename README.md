@@ -42,7 +42,7 @@ U.S. Navy veteran · MBA (University of Georgia, Terry College of Business) · L
 - 📈 Lean Six Sigma Green Belt
 - 💻 CompTIA A+
 - 🖥️ ClickShare Certified Technical Expert (Barco)
-- ⚓ U.S. Navy, Electrician's Mate (Nuclear) training
+- ⚓ U.S. Navy veteran
 
 ---
 
