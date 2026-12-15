@@ -1,7 +1,7 @@
 # Hi, I'm David 👋
 
 **IT leader and solutions architect** in Atlanta, GA. I troubleshoot enterprise products at a global scale by day and build home lab infrastructure by night.
-U.S. Navy veteran · MBA (University of Georgia, Terry College of Business) · Lean Six Sigma Green Belt
+U.S. Navy veteran · MBA (University of Georgia) · B.S. in Information Technology, Cybersecurity (Georgia Southern) · Lean Six Sigma Green Belt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-daviddlafo-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daviddlafo/)
 [![DawgHouseLab](https://img.shields.io/badge/DawgHouseLab-home_lab-0095D5?logo=github&logoColor=white)](https://github.com/DawgHouseLab)
@@ -39,6 +39,7 @@ U.S. Navy veteran · MBA (University of Georgia, Terry College of Business) · L
 ## Certifications and education
 
 - 🎓 MBA, University of Georgia, Terry College of Business
+- 🎓 Bachelor of Information Technology, Cybersecurity concentration, Georgia Southern University
 - 📈 Lean Six Sigma Green Belt
 - 💻 CompTIA A+
 - 🖥️ ClickShare Certified Technical Expert (Barco)
